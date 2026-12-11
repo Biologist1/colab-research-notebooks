@@ -7,6 +7,17 @@ A research repository documenting a microscopy image-analysis workflow with **Se
 
 The repository is organized to make both the **implementation and its scientific context** inspectable. The research code is public; unreleased datasets, trained weights and unverified results are deliberately not presented as public artifacts.
 
+## Technical highlights
+
+- **Segmentation:** comparison of transformer-based SegFormer-B0 and convolutional U-Net with a ResNet34 encoder.
+- **Data preparation:** COCO polygon annotations converted into semantic masks.
+- **Evaluation:** foreground Dice and quantitative measurements derived from predicted masks.
+- **Reproducibility:** documented experiment configurations, executable notebook source, and explicit data and model release conditions.
+
+## Getting started
+
+Review the [project overview](docs/PROJECT_OVERVIEW.md) and [tutorial](docs/TUTORIAL.md), then inspect the model notebooks below. Full execution requires the documented dataset and dependencies; the public release does not yet contain the source data or trained checkpoints.
+
 ## Repository structure
 
 ```text
